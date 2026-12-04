@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-02T22:30:22.365944Z",
+  "generatedAt": "2026-12-04T01:51:09.994831Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "《eBPF Observability 实战指南》—— 从入门到生产级应用",
+      "description": "深度解析 eBPF Observability 核心原理、最佳实践、常见坑与性能调优。包含完整项目代码、架构图解、部署清单。适合 SRE/平台 系统学习。",
+      "category": "Linux 内核",
+      "readTime": 22,
+      "url": "https://ebpf.io/what-is-ebpf/"
+    },
     {
       "date": "2026-12-02",
       "title": "《WebAssembly Component Model 实战指南》—— 从入门到生产级应用",
