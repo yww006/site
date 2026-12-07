@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-06T08:38:16.935925Z",
+  "generatedAt": "2026-12-07T09:34:40.492594Z",
   "items": [
+    {
+      "date": "2026-12-07",
+      "title": "《GraphQL Federation 实战指南》—— 从入门到生产级应用",
+      "description": "深度解析 GraphQL Federation 核心原理、最佳实践、常见坑与性能调优。包含完整项目代码、架构图解、部署清单。适合 架构师 系统学习。",
+      "category": "API 设计",
+      "readTime": 16,
+      "url": "https://www.apollographql.com/docs/federation/"
+    },
     {
       "date": "2026-12-05",
       "title": "《Chrome DevTools 进阶技巧》—— 提升 27% 开发效率的 12 个隐藏功能",
