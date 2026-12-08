@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-07T09:34:40.492594Z",
+  "generatedAt": "2026-12-08T11:43:09.631257Z",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "《OpenTelemetry Auto-Instrumentation 实战指南》—— 从入门到生产级应用",
+      "description": "深度解析 OpenTelemetry Auto-Instrumentation 核心原理、最佳实践、常见坑与性能调优。包含完整项目代码、架构图解、部署清单。适合 SRE/后端 系统学习。",
+      "category": "可观测性",
+      "readTime": 18,
+      "url": "https://opentelemetry.io/docs/zero-code/"
+    },
     {
       "date": "2026-12-07",
       "title": "《GraphQL Federation 实战指南》—— 从入门到生产级应用",
