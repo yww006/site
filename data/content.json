@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-10T15:09:13.113265Z",
+  "generatedAt": "2026-12-11T16:11:13.456327Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "《React Server Components 实战指南》—— 从入门到生产级应用",
+      "description": "深度解析 React Server Components 核心原理、最佳实践、常见坑与性能调优。包含完整项目代码、架构图解、部署清单。适合 React 开发者 系统学习。",
+      "category": "前端框架",
+      "readTime": 20,
+      "url": "https://react.dev/learn/server-components"
+    },
     {
       "date": "2026-12-10",
       "title": "《Git 进阶技巧》—— 提升 50% 开发效率的 7 个隐藏功能",
