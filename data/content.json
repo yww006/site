@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-15T20:05:01.334795Z",
+  "generatedAt": "2026-12-16T12:09:22.653191Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "《Git 进阶技巧》—— 提升 23% 开发效率的 15 个隐藏功能",
+      "description": "挖掘 Git 官方文档很少提及的高级用法：集合运行器、bisect 自动化、commit-graph 加速、预请求脚本、性能面板火焰图。实测可减少 50% 样板代码、加速调试循环。配合示例配置文件直接落地。",
+      "category": "效率工具",
+      "readTime": 12,
+      "url": "https://code.visualstudio.com/docs"
+    },
     {
       "date": "2026-12-15",
       "title": "《React Server Components 实战指南》—— 从入门到生产级应用",
