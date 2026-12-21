@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-20T05:57:28.864985Z",
+  "generatedAt": "2026-12-21T06:59:15.954283Z",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "《Postman 进阶技巧》—— 提升 38% 开发效率的 8 个隐藏功能",
+      "description": "挖掘 Postman 官方文档很少提及的高级用法：性能面板火焰图、Lighthouse CI、多光标重构、内置终端分屏。实测可减少 30% 样板代码、加速调试循环。配合示例配置文件直接落地。",
+      "category": "效率工具",
+      "readTime": 12,
+      "url": "https://learning.postman.com/docs/"
+    },
     {
       "date": "2026-12-20",
       "title": "《React Server Components 实战指南》—— 从入门到生产级应用",
