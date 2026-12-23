@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-22T07:23:18.685888Z",
+  "generatedAt": "2026-12-23T06:56:58.794659Z",
   "items": [
+    {
+      "date": "2026-12-23",
+      "title": "《Vite Plugin Development 实战指南》—— 从入门到生产级应用",
+      "description": "深度解析 Vite Plugin Development 核心原理、最佳实践、常见坑与性能调优。包含完整项目代码、架构图解、部署清单。适合 工具链工程师 系统学习。",
+      "category": "构建工具",
+      "readTime": 16,
+      "url": "https://vite.dev/guide/api-plugin.html"
+    },
     {
       "date": "2026-12-22",
       "title": "《WebAssembly Component Model 实战指南》—— 从入门到生产级应用",
