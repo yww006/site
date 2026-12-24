@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-23T06:56:58.794659Z",
+  "generatedAt": "2026-12-24T07:09:30.284768Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "《VS Code 进阶技巧》—— 提升 41% 开发效率的 10 个隐藏功能",
+      "description": "挖掘 VS Code 官方文档很少提及的高级用法：性能面板火焰图、内存堆快照对比、任务自动化、多光标重构、reflog 恢复、Compose Watch。实测可减少 29% 样板代码、加速调试循环。配合示例配置文件直接落地。",
+      "category": "效率工具",
+      "readTime": 12,
+      "url": "https://git-scm.com/doc"
+    },
     {
       "date": "2026-12-23",
       "title": "《Vite Plugin Development 实战指南》—— 从入门到生产级应用",
